@@ -33,9 +33,14 @@ When you give EIP to your instance, please run sudo chef-server-ctl reconfigure.
 
 ### Upgrade Chef-Server
 
-To update already installed Chef-Server, please follow the official documentation below.
-
+Before upgrade already installed Chef-Server, please follow the official documentation below.
 http://docs.getchef.com/upgrade_server_open_source.html
+
+1. Upgrade chef-server
+  - `yum update`.
+2. Run `chef-server-ctl upgrade`.
+3. Run `chef-server-ctl reconfigure`.
+4. Restart all services. Do `chef-server-ctl restart`.
 
 ## FAQ
 
@@ -60,4 +65,3 @@ rm /var/opt/chef-server/nginx/ca/*
 chef-server-ctl reconfigure
 chef-server-ctl restart
 ```
-
