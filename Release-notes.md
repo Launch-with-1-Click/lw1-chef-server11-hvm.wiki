@@ -1,5 +1,12 @@
 Release note of Chef-Server11 HVM AMI
 
+## Feb. 21. 2016
+
+- Amazon Linux 2015.09.01
+- Chef-Server version 11.1.7-1
+- Chef-DK version 0.11.0-1
+
+
 ## Jul. 10. 2015
 
 - Amazon Linux 2015.03
