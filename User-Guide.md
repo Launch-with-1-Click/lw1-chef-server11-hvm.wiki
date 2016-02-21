@@ -50,7 +50,7 @@ It is based on Amazon Linux 2014.09.1 which AWS officially provides.
 
 ### What is the version of Chef-Server?
 
-- 11.1.6
+- latest of 11.1.x
 
 ### What is the version of Chef-Client?
 
